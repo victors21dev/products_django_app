@@ -1,0 +1,17 @@
+{% extends "base.html" %} {%block content%} {% load crispy_forms_tags %}
+<div
+  style="width: 40%; position: relative; left: 50%; transform: translateX(-50%)"
+>
+  <div class="d-grid mb-4 mt-2">
+    <h1>Adicionar novo produto</h1>
+    <div>
+      <form method="POST">
+        {%csrf_token%} {{ form|crispy }}
+        <div>
+          <input class="btn btn-success" type="submit" />
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+{%endblock%}
